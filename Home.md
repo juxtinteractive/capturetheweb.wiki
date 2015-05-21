@@ -1,4 +1,1 @@
-Welcome to the capturetheweb wiki!
-
-
-Trello dev board ([link](https://trello.com/b/dY5LcJlI/capturetheweb))
+ - [Trello dev board](https://trello.com/b/dY5LcJlI/capturetheweb)
